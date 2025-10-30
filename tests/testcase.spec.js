@@ -11,3 +11,6 @@ const {test,expect} = require('@playwright/test')
     test ("my third case ", async function({page}) {
         expect(20).toBe(20);
     })
+    test.only ("my fourth case", async function({page}) {
+        expect("Ankit kumar").toContain("Ankit")
+    })

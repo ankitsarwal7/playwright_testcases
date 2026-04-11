@@ -14,3 +14,7 @@ const {test,expect} = require('@playwright/test')
     test.only ("my fourth case", async function({page}) {
         expect("Ankit kumar").toContain("Ankit")
     })
+    
+    test("my fifth case" ,async function ({page}){
+        expect("Ankit kumar".includes("kumar")).toBeTruthy()
+    } )
